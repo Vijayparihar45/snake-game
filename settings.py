@@ -1,0 +1,13 @@
+# Screen
+WIDTH = 600
+HEIGHT = 400
+
+# Snake
+BLOCK = 20
+SPEED = 10
+
+# Colors
+BLACK = (20, 20, 20)
+GREEN = (0, 255, 100)
+RED = (255, 50, 50)
+WHITE = (255, 255, 255)
